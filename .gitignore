@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+*-work/
+demo/*.mp4
+demo/*-work/
+*.mp4
+!examples/**/*.mp4

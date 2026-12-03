@@ -1,0 +1,11 @@
+@title: The City That Never Sleeps
+@image: a city skyline at night, neon lights reflecting on wet streets
+Every night, this city rewrites itself in light. Millions of windows, millions of stories, all awake at once.
+
+@title: The Quiet Hours
+@image: an empty street at dawn, first sunlight between tall buildings
+But just before dawn, there is a quiet hour. The streets empty, the noise fades, and the city holds its breath.
+
+@title: A New Day Begins
+@image: sunrise over rooftops, birds crossing a golden sky
+Then the sun rises, and everything starts again. New plans, new chances, new stories waiting to be told.
